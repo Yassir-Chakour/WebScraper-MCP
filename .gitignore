@@ -1,0 +1,34 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.python-version
+
+# --- Environments & Secrets ---
+# NEVER commit your .env file! It contains your API tokens.
+.env
+.venv/
+env/
+venv/
+ENV/
+
+# --- Project Specific Memory ---
+# We ignore memory.json so your local scrape history stays on your machine.
+memory.json
+
+# --- Poetry ---
+# We keep poetry.lock but sometimes ignore the cache
+.virtualenvs/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# --- IDEs & Editors ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- OS Specific ---
+.DS_Store
+Thumbs.db
